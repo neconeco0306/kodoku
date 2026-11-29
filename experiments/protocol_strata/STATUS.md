@@ -13,11 +13,11 @@ Observation timestamps are not upstream commit dates. Fetch failures are not pro
 
 | Source | Latest check (UTC) | Outcome |
 |---|---|---|
-| mcp | 2026-11-28T11:41:02Z | OK |
-| a2a | 2026-11-28T11:41:02Z | OK |
-| agent-skills | 2026-11-28T11:41:02Z | OK |
+| mcp | 2026-11-29T11:52:21Z | OK |
+| a2a | 2026-11-29T11:52:21Z | OK |
+| agent-skills | 2026-11-29T11:52:21Z | OK |
 
-Last attempted observation (UTC): 2026-11-28T11:41:02Z
+Last attempted observation (UTC): 2026-11-29T11:52:21Z
 
 Only the latest GitHub commit touching the watched path is checked each day.
 Intermediate changes can be missed. Upstream rename, API downtime, and history rewrites need investigation.
