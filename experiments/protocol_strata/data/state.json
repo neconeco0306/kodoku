@@ -2,7 +2,7 @@
   "sources": {
     "a2a": {
       "first_seen": "2026-10-09T19:35:24Z",
-      "last_seen": "2026-12-25T10:25:07Z",
+      "last_seen": "2026-12-26T09:52:31Z",
       "sha": "cfc9d34bc41e368827eb6446d31f912e44f795c5",
       "source_date": "2026-07-21T16:48:19Z",
       "source_url": "https://github.com/a2aproject/A2A/commit/cfc9d34bc41e368827eb6446d31f912e44f795c5",
@@ -10,7 +10,7 @@
     },
     "agent-skills": {
       "first_seen": "2026-10-09T19:35:24Z",
-      "last_seen": "2026-12-25T10:25:07Z",
+      "last_seen": "2026-12-26T09:52:31Z",
       "sha": "217be548739f21d6008915c29aefe320ea1a90af",
       "source_date": "2026-08-04T22:52:17Z",
       "source_url": "https://github.com/agentskills/agentskills/commit/217be548739f21d6008915c29aefe320ea1a90af",
@@ -18,11 +18,11 @@
     },
     "mcp": {
       "first_seen": "2026-10-09T19:35:24Z",
-      "last_seen": "2026-12-25T10:25:07Z",
-      "sha": "8c5d07c80753556fa05e3f0445da224241a0c094",
-      "source_date": "2026-12-17T05:32:31Z",
-      "source_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/8c5d07c80753556fa05e3f0445da224241a0c094",
-      "transitions": 5
+      "last_seen": "2026-12-26T09:52:31Z",
+      "sha": "de10e9ade14b9ba96c6dbc2f08f25818eadae5cc",
+      "source_date": "2026-12-25T22:13:28Z",
+      "source_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/de10e9ade14b9ba96c6dbc2f08f25818eadae5cc",
+      "transitions": 6
     }
   },
   "version": 1
